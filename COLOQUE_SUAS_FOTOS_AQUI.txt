@@ -1,0 +1,10 @@
+Salve aqui suas fotos com estes nomes exatos:
+
+ednan-hero-1.jpg
+ednan-profile-1.jpg
+ednan-stage-1.jpg
+ednan-stage-2.jpg
+ednan-bus.jpg
+ednan-banner-point.jpg
+
+Se quiser, eu também posso montar para você a Fase 2 com backend real.
